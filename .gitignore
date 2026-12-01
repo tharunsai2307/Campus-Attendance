@@ -1,0 +1,19 @@
+# Compiled C binaries & objects
+*.o
+*.obj
+*.exe
+
+# Local binary database & backups
+data/*.dat
+data/backups/*.bak
+
+# Generated CSV reports
+reports/*.csv
+
+# Node / Frontend build artifacts
+web/node_modules/
+web/dist/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
